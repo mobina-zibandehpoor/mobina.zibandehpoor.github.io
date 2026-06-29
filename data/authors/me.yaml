@@ -1,0 +1,154 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Mobina Zibandehpoor
+  given: Mobina
+  family: Zibandehpoor
+  alternate: ''
+  pronunciation: ''
+  pronouns: she/her
+postnominals:
+  - M.Sc.
+status:
+  icon: "🔬"
+role: M.Sc. Researcher
+bio: |
+  Hi, I'm Mobina, an M.Sc. mechatronics researcher passionate about non-invasive assessment of human cognitive performance. My work sits at the intersection of computer vision, biosignal analysis, and machine learning, developing multimodal frameworks that combine vision-based pose estimation, IMU motion capture, and eye tracking for interpretable behavioral analysis. I enjoy designing algorithms and experimental systems that connect mechatronic instrumentation with real-world cognitive assessment.
+
+  Please reach out if you're interested in collaborating on Human-Computer Interaction, biosignal analysis, or AI-driven behavioral assessment!😜
+affiliations:
+  - name: K. N. Toosi University of Technology
+    url: https://www.kntu.ac.ir/
+
+links:
+  - icon: at-symbol
+    url: mailto:mobinazibandeh@gmail.com
+    label: E-mail Me
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/mobina-zibandehpoor/
+    label: LinkedIn
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=_-slqcUAAAAJ&hl=en
+    label: Google Scholar
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Mobina-Zibandehpoor
+    label: ResearchGate
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0003-2355-5383
+    label: ORCID
+
+interests:
+  - Human-Computer Interaction
+  - Human-Machine Systems
+  - Computer Vision
+  - Cognitive Assessment
+  - Biosignal Processing
+  - Machine Learning & Explainable AI
+  - Mechatronics & Sensor Fusion
+  - Biomechatronic Systems
+
+
+
+
+education:
+  - degree: M.Sc. Mechatronics Engineering
+    institution: K. N. Toosi University of Technology
+    year: "Sep 2022 – May 2025"
+    start: 2022-09-01
+    end: 2025-05-31
+    summary: |
+      Thesis: Developing an Algorithm to Evaluate Human Spatial Navigation Based on Movement Patterns. Supervisor: Dr. Mehdi Delrobaei.
+  - degree: B.Sc. Electrical Engineering
+    institution: University of Zanjan
+    year: "Sep 2017 – Sep 2021"
+    start: 2017-09-01
+    end: 2021-09-30
+    summary: |
+      Thesis: Design and Implement a Weather Station and Sending Information to the Operator. Supervisor: Dr. Mahmood Rafaei-Booket.
+
+experience:
+  - role: Graduate Research Assistant
+    org: Mechatronics Laboratory, K. N. Toosi University of Technology
+    start: 2022-09-01
+    summary: |
+      Assisted in the supervision of undergraduate students in  Mechatronic Laboratory.
+  - role: Graduate Teaching Assistant, Neuromuscular Control Systems
+    org: K. N. Toosi University of Technology
+    start: 2024-09-01
+    end: 2025-02-28
+    summary: |
+      Supervised the course project on decision-making under cognitive biases. Assisted in data collection, grading assignments, and co-evaluating final projects.
+  - role: Graduate Teaching Assistant, Biomechatronic Systems
+    org: K. N. Toosi University of Technology
+    start: 2024-02-01
+    end: 2024-07-31
+    summary: |
+      Supervised the course project on assessing spatial navigation using eye movement signals. Responsibilities included data collection, study design, lectures, grading, and guiding students toward conference and journal publications.
+
+skills:
+  - name: Programming & Scientific Computing
+    items:
+      - label: Python
+        level: 5
+      - label: MATLAB & Simulink
+        level: 5
+      - label: C/C++
+        level: 4
+  - name: AI & Data Analysis
+    items:
+      - label: Machine Learning
+        level: 5
+      - label: Jupyter & LaTeX
+        level: 5
+      - label: Deep Learning
+        level: 4
+      - label: Explainable AI (XAI)
+        level: 4
+      - label: SPSS & G*Power
+        level: 4
+
+languages:
+  - name: Persian
+    level: 5
+    label: Native
+  - name: English
+    level: 4
+    label: Fluent
+
+awards:
+  - title: Nominated for Best Master's Thesis Award
+    awarder: IEEE Iran Section
+    date: "2025-11-01"
+    summary: Nominated for the Best Master's Thesis Award by the IEEE Iran Section.
+    icon: hero/trophy
+  - title: Best Paper Award
+    awarder: 29th International Computer Conference (CSICC)
+    date: "2025-02-01"
+    summary: Real-time Biometric Analysis of Eye Movement Patterns in Human Spatial Navigation.
+    icon: hero/trophy
+  - title: 3rd Place — 3 Minutes Thesis Presentation
+    awarder: K. N. Toosi University of Technology
+    date: "2025-03-01"
+    summary: Second National Competition for 3 Minutes Thesis Presentation.
+    icon: hero/academic-cap
+  - title: 3rd Place — 3 Minutes Article Presentation
+    awarder: K. N. Toosi University of Technology
+    date: "2024-03-01"
+    summary: First National Competition for 3 Minutes Article Presentation.
+    icon: hero/academic-cap
+  - title: Best Seminar — Electrical Engineering Faculty
+    awarder: K. N. Toosi University of Technology
+    date: "2024-03-01"
+    summary: Selected as one of the best seminars presented at the Electrical Engineering Faculty.
+    icon: hero/star
+  - title: 3rd Place — Best Bachelor's Thesis (IoT)
+    awarder: Third National IoT Competition
+    date: "2022-12-01"
+    summary: Third National Competition for the Best Bachelor's Thesis in Internet of Things.
+    icon: hero/trophy
+  - title: Top B.Sc. Student
+    awarder: University of Zanjan
+    date: "2021-09-01"
+    summary: Top student among Telecommunications Engineering students in B.Sc.
+    icon: hero/star
