@@ -49,6 +49,7 @@ sections:
     design:
       view: card
       columns: 2
+      fill_image: false
   - block: markdown
     content:
       title: Community & Service

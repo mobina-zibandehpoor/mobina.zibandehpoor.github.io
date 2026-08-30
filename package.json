@@ -5,6 +5,7 @@
   "packageManager": "pnpm@10.14.0",
   "description": "Academic CV starter template for Hugo Blox with Tailwind CSS v4",
   "scripts": {
+    "predev": "powershell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 1313 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }\"",
     "dev": "hugo server --disableFastRender --port 1313 --bind 127.0.0.1",
     "build": "hugo --minify && pnpm run pagefind",
     "pagefind": "pagefind --site public"

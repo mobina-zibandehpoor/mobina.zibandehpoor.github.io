@@ -57,9 +57,13 @@ outputs:
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 90
   anchor: smart
-  hint: picture
+  hint: text
+  webp:
+    quality: 100
+    useSharpYuv: true
+  png:
+    quality: 100
 timeout: 600000
 taxonomies:
   author: authors

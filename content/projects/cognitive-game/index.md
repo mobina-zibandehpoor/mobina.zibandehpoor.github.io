@@ -4,7 +4,7 @@ date: 2024-01-01
 tags:
   - Spatial Memory
   - Spatial Attention
-  - Python
+  - Experimental Design
 summary: Designed a 2D experimental game to assess spatial memory and spatial attention under different conditions with structured behavioral data logging.
 ---
 

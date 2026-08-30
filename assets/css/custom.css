@@ -144,3 +144,9 @@ body:has(link[rel="canonical"][href*="/publications/"]) .pt-1.no-prose a.group.f
 body:has(link[rel="canonical"][href*="/publications/"]) .pt-1.no-prose a.group.flex.text-right .flex.flex-col {
   align-items: flex-start;
 }
+
+/* Sharper featured diagrams on publication pages */
+.featured-image-wrapper img.featured-image {
+  width: 100%;
+  height: auto;
+}

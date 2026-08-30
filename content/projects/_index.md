@@ -7,7 +7,6 @@ sections:
   - block: collection
     content:
       title: Research Projects
-      text: Selected research and engineering projects from my graduate and undergraduate studies.
       count: 0
       filters:
         folders:
